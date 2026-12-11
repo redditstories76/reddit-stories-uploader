@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reddit Stories Uploader — Publish your own short videos to TikTok</title>
+<meta name="description" content="Reddit Stories Uploader is a small tool that publishes a creator's own short videos to their own TikTok account through TikTok's Content Posting API.">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+  :root { --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --bg:#ffffff; --soft:#f9fafb; --accent:#fe2c55; --accent-dark:#d61f45; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; gap:12px; padding:16px 20px; }
+  .logo { display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--ink); }
+  .logo img { width:36px; height:36px; border-radius:9px; }
+  .logo:hover { text-decoration:none; }
+  nav { margin-left:auto; font-size:15px; }
+  nav a { color:var(--muted); margin-left:18px; }
+  nav a:hover { color:var(--ink); }
+  main { padding:48px 0 64px; }
+  .hero { text-align:center; padding:24px 0 40px; }
+  .hero img { width:96px; height:96px; border-radius:22px; margin-bottom:20px; }
+  h1 { font-size:34px; line-height:1.2; letter-spacing:-0.5px; margin-bottom:14px; }
+  .lede { font-size:18px; color:var(--muted); max-width:640px; margin:0 auto 28px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; font-weight:700; font-size:17px; padding:13px 28px; border-radius:10px; }
+  .btn:hover { background:var(--accent-dark); text-decoration:none; }
+  .note { font-size:13px; color:var(--muted); margin-top:14px; }
+  h2 { font-size:24px; margin:44px 0 16px; letter-spacing:-0.3px; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .step { background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .step .num { display:inline-block; width:32px; height:32px; line-height:32px; text-align:center; border-radius:50%; background:var(--ink); color:#fff; font-weight:800; font-size:15px; margin-bottom:12px; }
+  .step h3 { font-size:17px; margin-bottom:6px; }
+  .step p { font-size:15px; color:var(--muted); }
+  .faq details { border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin-bottom:10px; background:#fff; }
+  .faq summary { font-weight:700; cursor:pointer; font-size:16px; }
+  .faq p { margin-top:8px; font-size:15px; color:var(--muted); }
+  footer { border-top:1px solid var(--line); padding:24px 0 32px; font-size:14px; color:var(--muted); }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:8px 24px; align-items:center; }
+  footer a { color:var(--muted); }
+  footer .copy { margin-left:auto; }
+  @media (max-width:640px) {
+    h1 { font-size:27px; }
+    .steps { grid-template-columns:1fr; }
+    nav a { margin-left:12px; }
+    footer .copy { margin-left:0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="icon.png" alt="Reddit Stories Uploader logo">Reddit Stories Uploader</a>
+    <nav>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <img src="icon.png" alt="Reddit Stories Uploader icon">
+      <h1>Publish your own short videos to your own TikTok account.</h1>
+      <p class="lede">Reddit Stories Uploader is a small, free tool for one creator. It takes a short video you made and posts it to your TikTok account using TikTok's official Content Posting API. Nothing is re-uploaded anywhere else, and nothing is shared with anyone.</p>
+      <a class="btn" href="https://www.tiktok.com/v2/auth/authorize/?client_key=awha5ent69edzwdh&amp;scope=user.info.basic,video.upload,video.publish&amp;response_type=code&amp;redirect_uri=https://redditstories76.github.io/reddit-stories-uploader/callback.html">Connect with TikTok</a>
+      <p class="note">You will be taken to TikTok to approve access. You can disconnect at any time from your TikTok settings.</p>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="num">1</span>
+          <h3>Connect TikTok</h3>
+          <p>Sign in with TikTok through Login Kit. The tool only asks for the permissions it needs to publish: your basic profile, video upload, and video publish.</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h3>Pick a video</h3>
+          <p>Choose one of your own short videos from your device, add a caption and hashtags, and preview it before anything is sent.</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h3>Publish with Direct Post</h3>
+          <p>The video is published straight to your TikTok profile through TikTok's Content Posting API with Direct Post. No drafts, no middlemen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <h2>Frequently asked questions</h2>
+      <details>
+        <summary>What does this tool do?</summary>
+        <p>It publishes short videos you created to your own TikTok account. That is all it does. It does not edit, repost, or distribute your videos anywhere else.</p>
+      </details>
+      <details>
+        <summary>What data does it touch?</summary>
+        <p>When you connect, TikTok gives the tool a temporary access token so it can upload on your behalf, plus your basic profile information (username and profile photo) so it can confirm which account is connected. It does not store your videos and it never sees your TikTok password. See the <a href="privacy.html">Privacy Policy</a> for the full details.</p>
+      </details>
+      <details>
+        <summary>How do I disconnect?</summary>
+        <p>Open TikTok, go to Settings and privacy &gt; Security and permissions &gt; Manage app permissions, find Reddit Stories Uploader, and revoke access. The tool immediately loses the ability to post anything for you.</p>
+      </details>
+      <details>
+        <summary>Does it cost anything?</summary>
+        <p>No. The tool is free for its own creator's use. There are no subscriptions, no fees, and no ads.</p>
+      </details>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="mailto:morenazo7676@gmail.com">Contact</a>
+    <span class="copy">&copy; 2026 Reddit Stories Uploader</span>
+  </div>
+</footer>
+</body>
+</html>
